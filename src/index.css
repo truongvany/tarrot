@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400..700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #15111e;
+  --color-on-background: #e7dff2;
+  --color-surface: #15111e;
+  --color-surface-container: #211e2b;
+  --color-on-surface: #e7dff2;
+  --color-on-surface-variant: #d0c5b3;
+  --color-primary: #e4c36e;
+  --color-outline: #98907f;
+  
+  --font-serif: "Noto Serif", serif;
+  --font-sans: "Newsreader", serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}
+
+.starfield {
+  background-image: 
+    radial-gradient(1px 1px at 10% 20%, rgba(255, 255, 255, 0.8) 1px, transparent 1px),
+    radial-gradient(1px 1px at 30% 40%, rgba(255, 255, 255, 0.6) 1px, transparent 1px),
+    radial-gradient(2px 2px at 50% 10%, rgba(255, 255, 255, 0.5) 1px, transparent 1px),
+    radial-gradient(1px 1px at 70% 80%, rgba(255, 255, 255, 0.9) 1px, transparent 1px),
+    radial-gradient(2px 2px at 90% 30%, rgba(255, 255, 255, 0.4) 1px, transparent 1px);
+  background-size: 200px 200px;
+}
+
+.glow-overlay {
+  background: radial-gradient(circle at center, rgba(168, 147, 213, 0.15) 0%, transparent 60%);
+}
+
+.preserve-3d { transform-style: preserve-3d; }
+.perspective-1000 { perspective: 1000px; }
+.backface-hidden { backface-visibility: hidden; }
+.rotate-y-180 { transform: rotateY(180deg); }
